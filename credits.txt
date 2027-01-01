@@ -1,0 +1,103 @@
+CLASSIC RESPAWN 1.0 - CREDITS, REFERENCES AND LICENSES
+Licenses checked at their sources on January 1, 2027.
+
+Idea, spawn points and in-game testing: xl3g3nd4ryx
+Script written with Claude
+
+The mod itself is under the MIT License, Copyright (c) 2027 xl3g3nd4ryx. See the
+LICENSE file. The material from others listed in section 1 keeps its own license.
+
+
+1. INCLUDED IN THE MOD
+----------------------
+
+VISE (Vice Script Engine), by letilav0
+  https://github.com/letilav0/VISE
+  License: MIT
+  Used for: the weapon names and IDs in the script come from the weapon list in
+  VISE's menu. Changed: items such as binoculars, cameras and sports gear were
+  left out.
+  The full license text is in section 4.
+
+GTA VI Landmarks Data (CC BY 4.0) - https://map.gtadb.org
+  Copyright (C) 2025-2026 GTADB.ORG and contributors
+  https://github.com/rolux/gtadb.org
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Used for: finding many of the hospitals and police stations, and some of their
+  names. Changed: some names were shortened or reworded, and the map positions
+  were replaced by respawn points recorded in the game.
+
+
+2. NEEDED TO RUN THE MOD (not included)
+---------------------------------------
+
+VISE 1.2.5, by letilav0
+  https://github.com/letilav0/VISE
+  License: MIT
+
+
+3. REFERENCES AND TOOLS (nothing from these is included as such)
+----------------------------------------------------------------
+
+VISE documentation, examples and script checker
+  https://github.com/letilav0/VISE
+  License: MIT
+  Used for: how to call the game's functions, and checking the script.
+
+vi-natives, by ragetools
+  https://github.com/ragetools/vi-natives
+  License: none stated for the project. Its page says that its parameter types
+  come from scripthook-vi's NativeDB under CC BY 4.0.
+  Used for: only indirectly. VISE credits it for the names of the game functions
+  that the script calls.
+
+GTA 6 Streets
+  https://gta6streets.com
+  License: its terms say that its landmark coordinates come from gtadb.org and
+  are under CC BY 4.0. They allow personal, non-commercial use of the site.
+  Used for: looking up places on the map.
+
+Luau, by Roblox Corporation and Lua.org, PUC-Rio
+  https://github.com/luau-lang/luau
+  License: MIT
+  Used for: the language the script is written in.
+
+luau-web, by xNasuni
+  https://github.com/xNasuni/luau-web
+  License: MIT
+  Used for: testing the script outside the game.
+
+
+4. LICENSE TEXT FOR THE INCLUDED VISE MATERIAL
+----------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 letilav0
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+5. TRADEMARKS
+-------------
+
+Grand Theft Auto and related names belong to Take-Two Interactive and Rockstar
+Games. This is an unofficial, non-commercial fan mod. It is not affiliated with or
+endorsed by either company, and it includes no game files.
